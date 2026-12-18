@@ -1,0 +1,142 @@
+# 2027 传媒影视直播实习岗位清单（每日更新）
+
+最近 30 天企业官网新发布的传媒影视直播方向的实习岗位（含影视媒体、采编写作与直播岗位），共 60 个，每天自动更新。
+
+最近更新：2026-12-18（北京时间）
+
+> 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_media_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
+
+按城市筛选更多传媒影视直播实习岗位：[锦鲤求职 · 传媒影视直播实习岗位](https://jinliqiuzhi.com/jobs/intern.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_media_internship)
+
+## 按方向看
+
+| 方向 | 校招 | 实习 |
+|---|---|---|
+| 软件开发 | [软件开发校招](https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus) | [软件开发实习](https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship) |
+| 人工智能 | [人工智能校招](https://github.com/jinliqiuzhi/2027-AI-Campus) | [人工智能实习](https://github.com/jinliqiuzhi/2027-AI-Internship) |
+| 数据 | [数据校招](https://github.com/jinliqiuzhi/2027-Data-Campus) | [数据实习](https://github.com/jinliqiuzhi/2027-Data-Internship) |
+| 测试 | [测试校招](https://github.com/jinliqiuzhi/2027-QA-Campus) | [测试实习](https://github.com/jinliqiuzhi/2027-QA-Internship) |
+| 运维技术支持 | [运维技术支持校招](https://github.com/jinliqiuzhi/2027-DevOps-Campus) | [运维技术支持实习](https://github.com/jinliqiuzhi/2027-DevOps-Internship) |
+| 电子硬件 | [电子硬件校招](https://github.com/jinliqiuzhi/2027-Hardware-Campus) | [电子硬件实习](https://github.com/jinliqiuzhi/2027-Hardware-Internship) |
+| 产品经理 | [产品经理校招](https://github.com/jinliqiuzhi/2027-Product-Manager-Campus) | [产品经理实习](https://github.com/jinliqiuzhi/2027-Product-Manager-Internship) |
+| 运营客服 | [运营客服校招](https://github.com/jinliqiuzhi/2027-Operations-Campus) | [运营客服实习](https://github.com/jinliqiuzhi/2027-Operations-Internship) |
+| 市场营销 | [市场营销校招](https://github.com/jinliqiuzhi/2027-Marketing-Campus) | [市场营销实习](https://github.com/jinliqiuzhi/2027-Marketing-Internship) |
+| 财务 | [财务校招](https://github.com/jinliqiuzhi/2027-Accounting-Campus) | [财务实习](https://github.com/jinliqiuzhi/2027-Accounting-Internship) |
+| 销售 | [销售校招](https://github.com/jinliqiuzhi/2027-Sales-Campus) | [销售实习](https://github.com/jinliqiuzhi/2027-Sales-Internship) |
+| 证券基金期货 | — | [证券基金期货实习](https://github.com/jinliqiuzhi/2027-Securities-Internship) |
+| 机械 | [机械校招](https://github.com/jinliqiuzhi/2027-Mechanical-Campus) | — |
+| 电气自动化 | [电气自动化校招](https://github.com/jinliqiuzhi/2027-Electrical-Campus) | — |
+| 汽车 | [汽车校招](https://github.com/jinliqiuzhi/2027-Automotive-Campus) | — |
+| 生物医药 | [生物医药校招](https://github.com/jinliqiuzhi/2027-Biopharma-Campus) | — |
+| 技术项目管理 | [技术项目管理校招](https://github.com/jinliqiuzhi/2027-Project-Management-Campus) | — |
+| 人力资源 | [人力资源校招](https://github.com/jinliqiuzhi/2027-HR-Campus) | [人力资源实习](https://github.com/jinliqiuzhi/2027-HR-Internship) |
+| 行政 | [行政校招](https://github.com/jinliqiuzhi/2027-Admin-Campus) | [行政实习](https://github.com/jinliqiuzhi/2027-Admin-Internship) |
+| 法务 | [法务校招](https://github.com/jinliqiuzhi/2027-Legal-Campus) | — |
+| 金融银行保险 | [金融银行保险校招](https://github.com/jinliqiuzhi/2027-Finance-Campus) | [金融银行保险实习](https://github.com/jinliqiuzhi/2027-Finance-Internship) |
+| 设计 | — | [设计实习](https://github.com/jinliqiuzhi/2027-Design-Internship) |
+| 质量安全 | [质量安全校招](https://github.com/jinliqiuzhi/2027-Quality-Safety-Campus) | [质量安全实习](https://github.com/jinliqiuzhi/2027-Quality-Safety-Internship) |
+| 生产营运 | [生产营运校招](https://github.com/jinliqiuzhi/2027-Manufacturing-Ops-Campus) | — |
+| 化工 | [化工校招](https://github.com/jinliqiuzhi/2027-Chemical-Campus) | — |
+| 能源环保 | [能源环保校招](https://github.com/jinliqiuzhi/2027-Energy-Environment-Campus) | — |
+| 医疗临床 | [医疗临床校招](https://github.com/jinliqiuzhi/2027-Medical-Campus) | — |
+| 建筑工程 | [建筑工程校招](https://github.com/jinliqiuzhi/2027-Construction-Campus) | — |
+| 供应链物流 | [供应链物流校招](https://github.com/jinliqiuzhi/2027-Supply-Chain-Campus) | — |
+| 采购贸易 | [采购贸易校招](https://github.com/jinliqiuzhi/2027-Procurement-Trade-Campus) | — |
+| 教育培训 | [教育培训校招](https://github.com/jinliqiuzhi/2027-Education-Campus) | — |
+| 传媒影视直播 | [传媒影视直播校招](https://github.com/jinliqiuzhi/2027-Media-Campus) | **本页** |
+| 咨询翻译法律 | [咨询翻译法律校招](https://github.com/jinliqiuzhi/2027-Consulting-Campus) | [咨询翻译法律实习](https://github.com/jinliqiuzhi/2027-Consulting-Internship) |
+| 零售餐饮服务 | [零售餐饮服务校招](https://github.com/jinliqiuzhi/2027-Service-Campus) | [零售餐饮服务实习](https://github.com/jinliqiuzhi/2027-Service-Internship) |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/jinliqiuzhi/2027-Jobs) | |
+
+## 目录
+
+- [影视媒体](#影视媒体)（41）
+- [直播](#直播)（10）
+- [采编/写作/出版](#采编写作出版)（6）
+- [其他](#其他)（3）
+
+## 影视媒体
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 北京翼鸥教育科技 | 【品牌媒体中心】AIGC 短视频创意实习生(J11097) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 淘天集团 | 业务技术-视频与图片调色师 | 北京、杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213741.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 哔哩哔哩 | AIGC 创作与评测实习生（图像 / 视频方向） | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 作业帮 | 视频剪辑实习生（D111844） | — | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210437.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 阅文集团 | 实习生-漫剧内容策划（27届） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210957.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 中信出版 | 视频编导实习生 | — | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 长隆集团 | 氛围督导实习生（海洋王国） | — | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209897.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 巨人网络 | 分镜编导（28届实习） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 小米 | 视频拍摄剪辑实习生 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209011.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 网易 | 音频实习生（base：杭州） | 杭州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210064.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 华强方特旅游发展 | 演艺类实习生 | 邯郸 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 哔哩哔哩 | AI动画实习生 | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206971.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 作业帮 | 视频剪辑实习生（D111812） | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207740.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 游族网络 | AIGC视频制作实习生 | 上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1210282.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 网易 | 编剧实习生（base 杭州） | 杭州 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204657.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 网易 | 视频剪辑实习生 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203035.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 上海人工智能实验室 | 【实习】内容运营实习生（科技视频剪辑）-产品规划中心 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202690.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 作业帮 | 短视频编导实习生（D111754） | — | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 上海都市乐聆文化传播 | IP策划助理 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198215.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 虎牙 | AI短视频编导实习生 | 佛山 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195904.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 《中国文化报》社 | 【实习生岗】新媒体实习生（视频制作方向） | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 零一万物 | AI 视频创作与剪辑实习生 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1191661.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 好未来集团 | AI实习生-北京 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189752.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 好未来集团 | 编导实习生 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189749.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 好未来 | 编导实习生 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 好未来集团 | 在线语培-剪辑实习生（教育IP） | — | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1189748.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 纵横通信 | 互联网事业部-互联网市场中心-编剧实习生 | 长沙 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1191618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 北京市海淀区国有资产投资集团 | 新媒体运营实习生（视频/图片/文字处理方向） | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1192689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 晶晨股份 | AI 内容与系统支持实习生(J11800) | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183586.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 新东方 | FY27-文旅实习生（剪辑方向）(J61359) | 广州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1180652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 白贝壳 | 短视频编导实习生 | 杭州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 滴滴 | 国际事业群IBG（55）产品实习生【MJ020897】 | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1174408.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 正大乐檬奇文化传媒 | 影视编辑实习生(J24689) | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173144.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 同程旅行 | 短视频实习生 | 苏州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171450.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 字节跳动 | 游戏AI编导实习生 - A1 | 杭州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169969.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 雷特科技 | 剪辑实习生 | 长沙 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169793.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 上海姚记科技 | AIGC视觉分镜实习生 | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 网易云音乐 | 视频拍摄及制作实习生（网易云音乐） | 杭州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 特斯拉 | 短视频编导实习生 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 网易游戏 | 游戏视频编导 | 杭州、上海、广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1168299.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+| 字节跳动 | Seedance2.5动画导演实习生 - Seed MaaS | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163312.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%BD%B1%E8%A7%86%E5%AA%92%E4%BD%93) |
+
+## 直播
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 长隆集团 | 新媒体运营实习生（海洋王国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214375.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 中信出版 | 直播运营实习生 | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208569.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 小红书 | 直播运营实习生（互动聊天&潮流运动方向） | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203063.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 浙江森马服饰 | 直播/主播实习生 | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1197374.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 好未来集团 | 直播运营实习生1-1204 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193369.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 好未来集团 | 直播运营实习生2-1204 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193351.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 美腕 | 项目执行实习生(J12638) | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190492.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 携程集团 | 第三方平台业务助理(MJ038066) | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1202556.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 好未来 | 教育主播实习生 | 北京、郑州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1190627.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+| 长隆集团 | 抖音主播实习生 | 广州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E7%9B%B4%E6%92%AD) |
+
+## 采编/写作/出版
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 网易 | 娱乐内容编辑实习生 | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214007.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+| 网易 | 浪潮内容编辑实习生 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+| 中信出版 | 编辑助理实习生（动漫：日语方向） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208573.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+| 作业帮 | 编辑实习生（D111750） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201330.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+| 中信出版 | 短视频编导实习生（财经、社科方向） | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1183912.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+| 顺丰 | 人力资源实习生（新闻传媒文案） | — | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E9%87%87%E7%BC%96%2F%E5%86%99%E4%BD%9C%2F%E5%87%BA%E7%89%88) |
+
+## 其他
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 作业帮 | 视频剪辑实习生（D111826） | 郑州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210443.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%85%B6%E4%BB%96%E4%BC%A0%E5%AA%92%E8%81%8C%E4%BD%8D) |
+| 哔哩哔哩 | 音乐制作实习生（儿童动画方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1181492.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%85%B6%E4%BB%96%E4%BC%A0%E5%AA%92%E8%81%8C%E4%BD%8D) |
+| 白贝壳 | 短视频拍剪实习生 | 杭州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179077.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_media_internship&utm_content=%E5%85%B6%E4%BB%96%E4%BC%A0%E5%AA%92%E8%81%8C%E4%BD%8D) |
+
+## 说明
+
+- 岗位来自企业官网和官方招聘系统公开发布的信息，只列在招岗位。投递以企业官网为准。
+- 每天北京时间 9 点左右更新，超过 30 天或已停招的岗位会移出。
+- 岗位信息有误、需要下架，请提 Issue。
