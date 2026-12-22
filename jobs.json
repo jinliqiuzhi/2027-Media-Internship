@@ -1,13 +1,306 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1219360,
+      "title": "AI 视频制作实习生",
+      "company": "深圳市锐明技术股份有限公司",
+      "brand": "深圳市锐明技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1W2mMm1fdWzc4fNhlJ4zLfxe.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://streamax.zhiye.com/intern/detail?jobAdId=7adacfe7-f494-459b-90b7-48f57a30b729",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "后期制作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "广告学",
+        "传播学",
+        "广播电视编导",
+        "动画",
+        "影视摄影与制作",
+        "视觉传达设计",
+        "数字媒体艺术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "影视摄影与制作、广播电视编导、数字媒体艺术、动画、视觉传达设计、广告学、传播学等相关专业优先。\n专业不限，具备优秀 AI 视觉创作能力及相关作品者优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 200,
+      "salary_max": 200,
+      "skills": [
+        "AI 视频创作",
+        "主流 AI 图像及视频生成工具",
+        "AI 视频素材的生成与优化",
+        "视觉审美及影视叙事能力",
+        "构图、光影、色彩、镜头语言及剪辑节奏",
+        "脚本及分镜",
+        "画面质感、角色一致性及镜头连续性",
+        "DaVinci Resolve、Adobe Premiere Pro、Final Cut Pro 中至少一种剪辑工具",
+        "基础剪辑、调色、音频处理及视频包装能力"
+      ],
+      "posted_at": "2026-12-21T03:11:36",
+      "first_seen_at": "2026-12-21T22:10:22.860750",
+      "last_seen_at": "2026-12-21T22:12:04.339506"
+    },
+    {
+      "id": 1217391,
+      "title": "视频剪辑助理(J68748)",
+      "company": "新东方",
+      "brand": "新东方",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.xdf.cn/intern/detail?jobAdId=9e57128d-9f40-4e5b-885a-6fcf22bbc9cc",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "视频剪辑",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "大专以上学历，可长期兼职至少 4 个月以上，周出勤4天以上，欢迎27届&28届在校生投递；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "不接受无实习经验",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "视频剪辑能力",
+        "PR、剪映等剪辑软件"
+      ],
+      "posted_at": "2026-12-21T02:54:04",
+      "first_seen_at": "2026-12-21T19:07:32.339342",
+      "last_seen_at": "2026-12-21T19:09:36.849375"
+    },
+    {
+      "id": 1218983,
+      "title": "音响师实习生",
+      "company": "中旅国际-深圳锦绣中华发展有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232384655377045510",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "直播/影视/传媒",
+      "subcategory": "影视媒体",
+      "category_l3": "录音/音效",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [
+        "机电技术教育",
+        "电子信息类",
+        "戏剧与影视学类",
+        "影视技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，音频、影视技术、舞台灯光、机电、电子信息等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "专业音响、舞台灯光基础常识",
+        "基础故障排查"
+      ],
+      "posted_at": "2026-12-21T01:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:07:36.945705"
+    },
+    {
+      "id": 1219029,
+      "title": "音乐内容编辑实习生（华语方向）",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80600",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027年及之后毕业，本科及以上学历",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "华语音乐、艺人、音乐版权"
+      ],
+      "posted_at": "2026-12-20T23:44:44",
+      "first_seen_at": "2026-12-21T21:02:23.740994",
+      "last_seen_at": "2026-12-21T21:04:26.906370"
+    },
+    {
+      "id": 1217882,
+      "title": "编辑助理实习生（英语专业）",
+      "company": "中国人民大学出版社有限公司",
+      "brand": "中国人民大学出版社",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Yp5663jh9XgfeijY1NBfpM.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232417642185496582",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "直播/影视/传媒",
+      "subcategory": "采编/写作/出版",
+      "category_l3": "编辑",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "英语"
+      ],
+      "graduation_requirement": "英语专业硕士在读",
+      "major_requirement": "英语专业硕士在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 120,
+      "salary_max": 150,
+      "skills": [
+        "Office办公软件",
+        "Word、PPT排版整理",
+        "文字校对意识",
+        "阅读理解能力",
+        "各类新媒体渠道运营模式、平台交易规则及对应平台的内容传播特性",
+        "文案创作能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:28:00.362578",
+      "last_seen_at": "2026-12-21T19:29:33.716315"
+    },
     {
       "id": 1215542,
       "title": "文字编辑实习生（中文、历史学、哲学、新闻传播学相关专业）",
       "company": "中国人民大学出版社有限公司",
       "brand": "中国人民大学出版社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1XnbSd3ojGAA1deNDl3VDtst.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Yp5663jh9XgfeijY1NBfpM.png",
       "company_tags": [
         "soe"
       ],
@@ -57,7 +350,7 @@
       ],
       "posted_at": "2026-12-18T05:35:39",
       "first_seen_at": "2026-12-18T19:27:39.611832",
-      "last_seen_at": "2026-12-20T19:27:15.466773"
+      "last_seen_at": "2026-12-21T19:28:00.362578"
     },
     {
       "id": 1215432,
@@ -116,7 +409,7 @@
       ],
       "posted_at": "2026-12-17T21:43:45.802000",
       "first_seen_at": "2026-12-18T19:23:03.754539",
-      "last_seen_at": "2026-12-20T19:20:25.750478"
+      "last_seen_at": "2026-12-21T19:23:06.289709"
     },
     {
       "id": 1216353,
@@ -188,7 +481,7 @@
       ],
       "posted_at": "2026-12-17T18:58:40",
       "first_seen_at": "2026-12-18T21:00:23.718690",
-      "last_seen_at": "2026-12-20T21:10:22.968985"
+      "last_seen_at": "2026-12-21T20:35:14.272639"
     },
     {
       "id": 1214375,
@@ -232,7 +525,7 @@
       ],
       "posted_at": "2026-12-17T09:00:20",
       "first_seen_at": "2026-12-17T20:09:29.027539",
-      "last_seen_at": "2026-12-20T20:15:17.880732"
+      "last_seen_at": "2026-12-21T20:18:32.623043"
     },
     {
       "id": 1214592,
@@ -292,7 +585,7 @@
       ],
       "posted_at": "2026-12-17T08:58:24",
       "first_seen_at": "2026-12-17T20:40:58.266390",
-      "last_seen_at": "2026-12-20T20:52:50.962007"
+      "last_seen_at": "2026-12-21T20:54:53.019835"
     },
     {
       "id": 1214007,
@@ -346,7 +639,7 @@
       ],
       "posted_at": "2026-12-17T01:06:30",
       "first_seen_at": "2026-12-17T19:41:14.230131",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1213741,
@@ -418,7 +711,7 @@
       ],
       "posted_at": "2026-12-17T01:01:34",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-20T19:28:22.792065"
+      "last_seen_at": "2026-12-21T19:54:58.338691"
     },
     {
       "id": 1211603,
@@ -477,7 +770,7 @@
       ],
       "posted_at": "2026-12-16T08:40:04",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1212460,
@@ -530,7 +823,7 @@
       ],
       "posted_at": "2026-12-15T22:55:10",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1210437,
@@ -576,7 +869,7 @@
       ],
       "posted_at": "2026-12-15T10:14:34",
       "first_seen_at": "2026-12-15T20:59:10.965720",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1210957,
@@ -631,7 +924,7 @@
       ],
       "posted_at": "2026-12-15T10:09:27",
       "first_seen_at": "2026-12-15T22:34:24.162978",
-      "last_seen_at": "2026-12-20T22:33:11.169004"
+      "last_seen_at": "2026-12-21T22:33:22.757651"
     },
     {
       "id": 1208567,
@@ -679,7 +972,7 @@
       ],
       "posted_at": "2026-12-15T09:58:00",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-20T19:08:02.058432"
+      "last_seen_at": "2026-12-21T19:05:24.613317"
     },
     {
       "id": 1208569,
@@ -729,7 +1022,7 @@
       "skills": [],
       "posted_at": "2026-12-15T09:56:34",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-20T19:08:02.058432"
+      "last_seen_at": "2026-12-21T19:05:24.613317"
     },
     {
       "id": 1209897,
@@ -771,7 +1064,7 @@
       ],
       "posted_at": "2026-12-15T07:54:51",
       "first_seen_at": "2026-12-15T20:31:11.152730",
-      "last_seen_at": "2026-12-20T20:15:17.880732"
+      "last_seen_at": "2026-12-21T20:18:32.623043"
     },
     {
       "id": 1210574,
@@ -849,7 +1142,7 @@
       ],
       "posted_at": "2026-12-15T07:29:04",
       "first_seen_at": "2026-12-15T21:02:44.318087",
-      "last_seen_at": "2026-12-20T23:59:31.573263"
+      "last_seen_at": "2026-12-21T21:10:35.487209"
     },
     {
       "id": 1208573,
@@ -907,7 +1200,7 @@
       ],
       "posted_at": "2026-12-15T05:22:59",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-20T19:08:02.058432"
+      "last_seen_at": "2026-12-21T19:05:24.613317"
     },
     {
       "id": 1209011,
@@ -942,7 +1235,7 @@
         "互联网/软件"
       ],
       "majors": [
-        "广播电视编导"
+        "艺术学"
       ],
       "graduation_requirement": "视频拍摄剪辑实习生-2027届",
       "major_requirement": "本科及以上学历，编导、影视制作等相关专业，有相关实习经验者优先。",
@@ -959,11 +1252,12 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
+        "创意思维",
         "PS、PR、AE等剪辑软件"
       ],
       "posted_at": "2026-12-15T04:45:54.693000",
       "first_seen_at": "2026-12-15T19:21:09.501793",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T21:34:39.398727"
     },
     {
       "id": 1210443,
@@ -1019,7 +1313,7 @@
       ],
       "posted_at": "2026-12-15T02:07:00",
       "first_seen_at": "2026-12-15T20:59:10.965720",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1210064,
@@ -1075,7 +1369,7 @@
       ],
       "posted_at": "2026-12-14T18:04:44",
       "first_seen_at": "2026-12-15T20:42:38.311951",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1210334,
@@ -1124,7 +1418,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1206971,
@@ -1184,7 +1478,7 @@
       ],
       "posted_at": "2026-12-14T09:55:54",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1207740,
@@ -1241,7 +1535,7 @@
       ],
       "posted_at": "2026-12-14T07:49:17",
       "first_seen_at": "2026-12-14T21:04:21.851687",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1204657,
@@ -1297,72 +1591,7 @@
       ],
       "posted_at": "2026-12-11T00:53:05",
       "first_seen_at": "2026-12-11T20:04:51.614025",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
-    },
-    {
-      "id": 1203035,
-      "title": "视频剪辑实习生",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80428",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "视频剪辑",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "金融学类",
-        "新闻传播学类"
-      ],
-      "graduation_requirement": "本科及以上在读或应届生，金融、经济、新闻、传媒等相关专业优先",
-      "major_requirement": "金融、经济、新闻、传媒等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "lt1",
-      "experience_requirement": "0-3年",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字功底",
-        "逻辑思维能力",
-        "剪映",
-        "视频的后期剪辑",
-        "包装",
-        "字幕",
-        "配乐",
-        "封面设计",
-        "审美",
-        "网感",
-        "信息检索能力"
-      ],
-      "posted_at": "2026-12-09T19:37:29",
-      "first_seen_at": "2026-12-10T21:13:07.881277",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1203063,
@@ -1414,14 +1643,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-20T21:24:23.278178"
+      "last_seen_at": "2026-12-21T20:44:42.558386"
     },
     {
       "id": 1202690,
       "title": "【实习】内容运营实习生（科技视频剪辑）-产品规划中心",
       "company": "上海人工智能实验室",
       "brand": "上海人工智能实验室",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
       "company_tags": [],
       "url": "https://www.shlab.org.cn/joinus/detail/7717514831045626131?mode=campus",
       "status": "open",
@@ -1470,7 +1699,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:55:21.275468",
-      "last_seen_at": "2026-12-20T21:06:47.620053"
+      "last_seen_at": "2026-12-21T20:32:52.015643"
     },
     {
       "id": 1201328,
@@ -1518,7 +1747,7 @@
       ],
       "posted_at": "2026-12-09T02:59:54",
       "first_seen_at": "2026-12-09T21:57:57.752824",
-      "last_seen_at": "2026-12-20T23:06:23.084323"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1201330,
@@ -1567,14 +1796,14 @@
       "skills": [],
       "posted_at": "2026-12-09T02:32:25",
       "first_seen_at": "2026-12-09T21:57:57.752824",
-      "last_seen_at": "2026-12-20T23:10:08.410870"
+      "last_seen_at": "2026-12-21T20:50:23.562990"
     },
     {
       "id": 1198215,
       "title": "IP策划助理",
       "company": "上海都市乐聆文化传播有限公司",
       "brand": "上海都市乐聆文化传播",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aPNpi2Ddbri2AUdZs1IX4Si.png",
       "company_tags": [
         "soe"
       ],
@@ -1623,7 +1852,7 @@
       ],
       "posted_at": "2026-12-08T07:58:52",
       "first_seen_at": "2026-12-08T20:37:43.453125",
-      "last_seen_at": "2026-12-20T21:18:23.150638"
+      "last_seen_at": "2026-12-21T20:35:13.014456"
     },
     {
       "id": 1195904,
@@ -1690,7 +1919,7 @@
       ],
       "posted_at": "2026-12-07T07:29:22",
       "first_seen_at": "2026-12-07T21:00:58.962656",
-      "last_seen_at": "2026-12-20T20:16:28.605010"
+      "last_seen_at": "2026-12-21T19:33:09.895485"
     },
     {
       "id": 1197374,
@@ -1731,14 +1960,14 @@
       "skills": [],
       "posted_at": "2026-12-07T01:17:43",
       "first_seen_at": "2026-12-08T19:49:00.205221",
-      "last_seen_at": "2026-12-20T22:09:54.847265"
+      "last_seen_at": "2026-12-21T20:29:05.283273"
     },
     {
       "id": 1195745,
       "title": "【实习生岗】新媒体实习生（视频制作方向）",
       "company": "《中国文化报》社有限公司",
       "brand": "《中国文化报》社",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/XByCm4xbPeq87lwGPtn0v.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230380714300801884",
       "status": "open",
@@ -1789,7 +2018,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1193369,
@@ -1952,7 +2181,7 @@
       ],
       "posted_at": "2026-12-03T20:02:39.465000",
       "first_seen_at": "2026-12-04T19:00:57.119969",
-      "last_seen_at": "2026-12-20T19:01:01.393016"
+      "last_seen_at": "2026-12-21T19:01:07.128189"
     },
     {
       "id": 1189752,
@@ -2136,7 +2365,7 @@
       ],
       "posted_at": "2026-12-03T08:35:14",
       "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1189748,
@@ -2235,7 +2464,7 @@
       ],
       "posted_at": "2026-12-03T07:47:33",
       "first_seen_at": "2026-12-03T18:51:21.602233",
-      "last_seen_at": "2026-12-20T21:59:00.383184"
+      "last_seen_at": "2026-12-21T22:00:23.182366"
     },
     {
       "id": 1191618,
@@ -2291,7 +2520,7 @@
       ],
       "posted_at": "2026-12-03T01:35:45",
       "first_seen_at": "2026-12-03T20:14:05.204056",
-      "last_seen_at": "2026-12-20T19:11:16.232098"
+      "last_seen_at": "2026-12-21T19:11:25.931732"
     },
     {
       "id": 1202556,
@@ -2348,7 +2577,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.120398",
-      "last_seen_at": "2026-12-20T20:44:23.831032"
+      "last_seen_at": "2026-12-21T20:38:22.805490"
     },
     {
       "id": 1192689,
@@ -2410,7 +2639,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1190627,
@@ -2470,7 +2699,7 @@
       ],
       "posted_at": "2026-12-02T09:57:26",
       "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1183912,
@@ -2523,7 +2752,7 @@
       ],
       "posted_at": "2026-12-02T01:44:43",
       "first_seen_at": "2026-12-03T16:02:21.485276",
-      "last_seen_at": "2026-12-20T19:08:02.058432"
+      "last_seen_at": "2026-12-21T19:05:24.613317"
     },
     {
       "id": 1181492,
@@ -2582,7 +2811,7 @@
       ],
       "posted_at": "2026-11-30T17:38:57",
       "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1183586,
@@ -2639,7 +2868,7 @@
       ],
       "posted_at": "2026-11-30T13:53:28",
       "first_seen_at": "2026-11-30T22:46:36.695892",
-      "last_seen_at": "2026-12-20T19:25:02.868923"
+      "last_seen_at": "2026-12-21T19:25:11.629894"
     },
     {
       "id": 1180652,
@@ -2694,7 +2923,7 @@
       ],
       "posted_at": "2026-11-30T11:55:38",
       "first_seen_at": "2026-11-30T19:02:41.805243",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1179077,
@@ -2751,7 +2980,7 @@
       ],
       "posted_at": "2026-11-27T10:39:51",
       "first_seen_at": "2026-11-27T22:25:33.361041",
-      "last_seen_at": "2026-12-20T19:26:44.030436"
+      "last_seen_at": "2026-12-21T19:27:12.019261"
     },
     {
       "id": 1179078,
@@ -2808,7 +3037,7 @@
       ],
       "posted_at": "2026-11-27T10:34:01",
       "first_seen_at": "2026-11-27T22:25:33.361041",
-      "last_seen_at": "2026-12-20T19:26:44.030436"
+      "last_seen_at": "2026-12-21T19:27:12.019261"
     },
     {
       "id": 1174408,
@@ -2876,7 +3105,7 @@
       ],
       "posted_at": "2026-11-26T17:57:09",
       "first_seen_at": "2026-11-26T19:18:08.635441",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1173144,
@@ -2941,7 +3170,7 @@
       ],
       "posted_at": "2026-11-25T15:48:19",
       "first_seen_at": "2026-11-25T22:01:34.691829",
-      "last_seen_at": "2026-12-20T20:31:14.810263"
+      "last_seen_at": "2026-12-21T20:34:49.746306"
     },
     {
       "id": 1171450,
@@ -2998,14 +3227,14 @@
       ],
       "posted_at": "2026-11-25T11:38:59",
       "first_seen_at": "2026-11-25T19:43:58.133531",
-      "last_seen_at": "2026-12-20T20:13:18.694619"
+      "last_seen_at": "2026-12-21T20:40:48.163092"
     },
     {
       "id": 1169969,
       "title": "游戏AI编导实习生 - A1",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3066,7 +3295,7 @@
       ],
       "posted_at": "2026-11-25T03:45:51.912000",
       "first_seen_at": "2026-11-25T19:00:17.256715",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1169793,
@@ -3122,7 +3351,7 @@
       ],
       "posted_at": "2026-11-24T10:46:06",
       "first_seen_at": "2026-11-24T23:15:54.197982",
-      "last_seen_at": "2026-12-20T22:02:42.398828"
+      "last_seen_at": "2026-12-21T22:03:30.281500"
     },
     {
       "id": 1167899,
@@ -3181,7 +3410,7 @@
       ],
       "posted_at": "2026-11-24T03:48:34",
       "first_seen_at": "2026-11-24T19:40:03.238167",
-      "last_seen_at": "2026-12-20T21:06:24.140302"
+      "last_seen_at": "2026-12-21T19:11:07.831970"
     },
     {
       "id": 1165677,
@@ -3244,7 +3473,7 @@
       ],
       "posted_at": "2026-11-23T13:15:25",
       "first_seen_at": "2026-11-23T21:38:03.494477",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1168299,
@@ -3305,14 +3534,14 @@
       "skills": [],
       "posted_at": "2026-11-23T08:50:16",
       "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-20T20:57:16.806133"
+      "last_seen_at": "2026-12-21T20:41:00.493235"
     },
     {
       "id": 1163312,
       "title": "Seedance2.5动画导演实习生 - Seed MaaS",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3379,7 +3608,7 @@
       ],
       "posted_at": "2026-11-23T07:18:18.626000",
       "first_seen_at": "2026-11-23T19:00:18.926095",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     }
   ]
 }
